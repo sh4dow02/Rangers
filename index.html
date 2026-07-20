@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Dreamy Friendship Scrapbook 🌌✨</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@500;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        :root {
+            --kuromi-dark: #120924;
+            --kuromi-purple: #9d8df2;
+            --kuromi-pink: #ffb7d5;
+            --pastel-lavender: #eae5ff;
+            --fluffy-white: #faf8ff;
+        }
+
+        body {
+            font-family: 'Fredoka', 'Quicksand', sans-serif;
+            background: linear-gradient(185deg, #100624 0%, #1e0e3b 50%, #311852 100%);
+            background-attachment: fixed;
+            overflow-x: hidden;
+            margin: 0;
+            color: #ffffff;
+        }
+
+        .sky-sparkles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            background-image: 
+                radial-gradient(circle, #ffffff 1px, transparent 1px),
+                radial-gradient(circle, var(--kuromi-pink) 1.5px, transparent 1.5px);
+            background-size: 70px 70px, 130px 130px;
+            background-position: 0 0, 50px 50px;
+            animation: starsTwinkle 8s ease-in-out infinite alternate;
+            opacity: 0.45;
+        }
+
+        @keyframes starsTwinkle {
+            0% { opacity: 0.3; transform: scale(0.97); }
+            100% { opacity: 0.7; transform: scale(1.03); }
+        }
+
+        .float-soft { animation: softFloat 4s ease-in-out infinite alternate; }
+
+        @keyframes softFloat {
+            0% { transform: translateY(0px) rotate(-1deg); }
+            100% { transform: translateY(-8px) rotate(1deg); }
+        }
+
+        .scrapbook-page {
+            background: rgba(29, 18, 51, 0.75);
+            backdrop-filter: blur(12px);
+            border: 3px solid rgba(157, 141, 242, 0.3);
+            border-radius: 32px;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+            position: relative;
+        }
+
+        .notebook-paper {
+            background-color: #fcfbf7;
+            background-image: linear-gradient(#e1dcd3 1px, transparent 1px);
+            background-size: 100% 24px;
+            color: #3b3530;
+            border-radius: 12px;
+            box-shadow: 5px 5px 20px rgba(0,0,0,0.15);
+            position: relative;
+            font-family: 'Caveat', cursive;
+        }
+
+        .washi-tape {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%) rotate(-2deg);
+            width: 120px;
+            height: 30px;
+            background: rgba(255, 183, 213, 0.6);
+            border-left: 2px dashed rgba(255, 255, 255, 0.5);
+            border-right: 2px dashed rgba(255, 255, 255, 0.5);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .polaroid-deck {
+            position: relative;
+            height: 360px;
+            width: 280px;
+            margin: 0 auto;
+        }
+
+        .polaroid-card {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: var(--fluffy-white);
+            padding: 14px 14px 36px 14px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+            cursor: pointer;
+            transform-origin: bottom center;
+        }
+
+        .polaroid-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+
+        .polaroid-caption {
+            font-family: 'Caveat', cursive;
+            color: #2b2520;
+            font-size: 1.5rem;
+            text-align: center;
+            margin-top: 10px;
+            line-height: 1.2;
+        }
+
+        .floating-heart {
+            position: absolute;
+            pointer-events: none;
+            animation: heartFloatUp 1.8s ease-out forwards;
+            z-index: 100;
+        }
+
+        @keyframes heartFloatUp {
+            0% { transform: translateY(0) scale(0.5) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-150px) scale(1.4) rotate(45deg); opacity: 0; }
+        }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: rgba(18, 9, 36, 0.3); }
+        ::-webkit-scrollbar-thumb { background: var(--kuromi-purple); border-radius: 10px; }
+
+        @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        .spin-slow { animation: spinSlow 6s linear infinite; }
+    </style>
+</head>
+<body class="relative min-h-screen text-white pb-24 px-4 md:px-8">
+
+    <div class="sky-sparkles"></div>
+
+    <div class="max-w-4xl mx-auto pt-8 md:pt-12 relative z-10 flex flex-col items-center">
+        <header class="text-center mb-8 float-soft">
+            <h1 class="text-4xl md:text-6xl font-bold tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-pink-300 via-purple-300 to-indigo-200">
+                Our Memory Lane 🌌🪐
+            </h1>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl items-stretch mb-8">
+            <div class="scrapbook-page p-6 flex flex-col justify-between items-center text-center">
+                <div class="w-full">
+                    <div class="polaroid-deck" id="polaroidDeck">
+                        <div class="polaroid-card" style="transform: rotate(-3deg); z-index: 4;" onclick="slideNextMemory()">
+                            <img src="1.jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/ffb7d5?text=Squad+Pic+📸';">
+                            <p class="polaroid-caption">🏆</p>
+                        </div>
+                        <div class="polaroid-card" style="transform: rotate(2deg); z-index: 3;" onclick="slideNextMemory()">
+                            <img src="2.jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/eae5ff?text=Laughs+Over+Nonsense+😹';">
+                            <p class="polaroid-caption">😹</p>
+                        </div>
+                        <div class="polaroid-card" style="transform: rotate(-1deg); z-index: 2;" onclick="slideNextMemory()">
+                            <img src="3.jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/ffb7d5?text=Late+Night+Trips+🍕';">
+                            <p class="polaroid-caption">🍕</p>
+                        </div>
+                        <div class="polaroid-card" style="transform: rotate(-1deg); z-index: 2;" onclick="slideNextMemory()">
+                            <img src="4.jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/ffb7d5?text=Late+Night+Trips+🍕';">
+                            <p class="polaroid-caption">🍕</p>
+                        </div>
+                        <div class="polaroid-card" style="transform: rotate(-1deg); z-index: 2;" onclick="slideNextMemory()">
+                            <img src="5.jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/ffb7d5?text=Late+Night+Trips+🍕';">
+                            <p class="polaroid-caption">🍕</p>
+                        </div>
+                        <div class="polaroid-card" style="transform: rotate(-1deg); z-index: 2;" onclick="slideNextMemory()">
+                            <img src="6.jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/ffb7d5?text=Late+Night+Trips+🍕';">
+                            <p class="polaroid-caption"></p>
+                        </div>
+                        <div class="polaroid-card" style="transform: rotate(-1deg); z-index: 2;" onclick="slideNextMemory()">
+                            <img src="47.jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/ffb7d5?text=Late+Night+Trips+🍕';">
+                            <p class="polaroid-caption"></p>
+                        </div>
+                        <div class="polaroid-card" style="transform: rotate(-1deg); z-index: 2;" onclick="slideNextMemory()">
+                            <img src="9.jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/ffb7d5?text=Late+Night+Trips+🍕';">
+                            <p class="polaroid-caption"></p>
+                        </div>
+                        <div class="polaroid-card" style="transform: rotate(-1deg); z-index: 2;" onclick="slideNextMemory()">
+                            <img src="10.jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/ffb7d5?text=Late+Night+Trips+🍕';">
+                            <p class="polaroid-caption"></p>
+                        </div>
+                        <div class="polaroid-card" style="transform: rotate(-1deg); z-index: 2;" onclick="slideNextMemory()">
+                            <img src="11.jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/ffb7d5?text=Late+Night+Trips+🍕';">
+                            <p class="polaroid-caption"></p>
+                        </div>
+                        <div class="polaroid-card" style="transform: rotate(-1deg); z-index: 2;" onclick="slideNextMemory()">
+                            <img src="12jpeg" alt="Memory" onerror="this.src='https://placehold.co/300x300/21153d/ffb7d5?text=Late+Night+Trips+🍕';">
+                            <p class="polaroid-caption"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scrapbook-page p-6 flex flex-col justify-between">
+                <div class="mb-6">
+                    <div class="bg-purple-950/50 p-4 rounded-xl border border-purple-500/30 text-center min-h-[90px] flex items-center justify-center">
+                        <p id="nostalgia-box" class="text-sm text-purple-200 italic font-medium">"Remember when we laughed so hard...?"</p>
+                    </div>
+                    <button onclick="generateNostalgia()" class="mt-3 w-full bg-purple-900/60 border border-purple-400/40 text-pink-200 py-1.5 rounded-xl text-xs">Spin a memory ✨</button>
+                </div>
+
+                <div class="relative pt-4">
+                    <div class="washi-tape"></div>
+                    <div class="notebook-paper p-5 pt-7 text-stone-800">
+                        <h4 class="text-xl font-bold border-b border-dashed border-stone-400 pb-1 mb-2">Our Time Capsule 📬</h4>
+                        <p class="text-md leading-relaxed">
+                            🧸💜
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="squad-song" loop>
+        <source src="Bruno Mars - Count on Me (Lyrics).mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="fixed bottom-6 right-6 z-40 bg-purple-950/90 border-2 border-pink-300/40 p-2 rounded-full shadow-2xl flex items-center space-x-3 cursor-pointer" id="music-player-widget" onclick="toggleMusicPlayback()">
+        <button class="w-10 h-10 rounded-full bg-gradient-to-r from-pink-300 to-purple-400 text-purple-950 flex items-center justify-center" id="music-toggle-btn">
+            <i class="fa-solid fa-play text-sm" id="music-icon"></i>
+        </button>
+    </div>
+
+    <script>
+        let isMusicPlaying = false;
+        const audioFile = document.getElementById("squad-song");
+
+        function toggleMusicPlayback() {
+            const musicIcon = document.getElementById("music-icon");
+            const toggleBtn = document.getElementById("music-toggle-btn");
+            if (isMusicPlaying) {
+                audioFile.pause();
+                musicIcon.className = "fa-solid fa-play text-sm";
+                toggleBtn.classList.remove("spin-slow");
+            } else {
+                audioFile.play();
+                musicIcon.className = "fa-solid fa-pause text-sm";
+                toggleBtn.classList.add("spin-slow");
+            }
+            isMusicPlaying = !isMusicPlaying;
+        }
+
+        function slideNextMemory() {
+            const deck = document.getElementById("polaroidDeck");
+            const cards = deck.getElementsByClassName("polaroid-card");
+            let topmostCard = null;
+            let highestZ = -999;
+            for (let card of cards) {
+                let z = parseInt(card.style.zIndex) || 0;
+                if (z > highestZ) { highestZ = z; topmostCard = card; }
+            }
+            if (topmostCard) {
+                topmostCard.style.transform = "translateX(320px) rotate(15deg) scale(0.9)";
+                topmostCard.style.opacity = "0";
+                setTimeout(() => {
+                    for (let card of cards) {
+                        let currentZ = parseInt(card.style.zIndex) || 0;
+                        card.style.zIndex = (card === topmostCard) ? 1 : currentZ + 1;
+                    }
+                    topmostCard.style.transform = `rotate(${(Math.random()*8-4).toFixed(1)}deg) scale(1)`;
+                    topmostCard.style.opacity = "1";
+                }, 500);
+            }
+        }
+
+        function generateNostalgia() {
+            const prompts = ["Remember when we laughed until we couldn't breathe? 😹", "Remember our 3 AM deep talks? ☕", "Remember our spontaneous food trip? 🍟"];
+            document.getElementById("nostalgia-box").innerText = prompts[Math.floor(Math.random() * prompts.length)];
+        }
+    </script>
+</body>
+</html>
